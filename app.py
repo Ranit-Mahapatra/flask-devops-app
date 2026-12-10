@@ -10,5 +10,12 @@ def home():
 def health():
     return jsonify(status="healthy")
 
+@app.route("/about")
+def about():
+    return jsonify(
+        application="flask-devops-app",
+        purpose="DevOps Assignment"
+    )
+
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
